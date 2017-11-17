@@ -12,7 +12,7 @@ Gauge-Visualstudio support requires `gauge.exe` to run as a daemon. Hence, Gauge
 
 3. Verify (1) and (2) above by running `gauge version` in your Command Prompt.
 
-4. Allow `gauge.exe` via Windows Firewall, if you have firewall enabled. You also need to allow `gauge` to use port `46678` in the firewall, since this is the port number that Gauge-Visualstudio uses by default. 
+4. Allow `gauge.exe` via Windows Firewall, if you have firewall enabled. You also need to allow `gauge` to use port range `46337-46997` in the firewall, since this is the port number that Gauge-Visualstudio uses by default. 
 
-5. If port `46678` has a conflict for some reason, you can tell Gauge-Visualstudio to use a different port by setting it in ``. Ensure that the port set in this setting is white-listed in your firewall. 
+5. If port range `46337-46997` has a conflict for some reason, or you cannot allow these ports in Windows Firewall, you can tell Gauge-Visualstudio to use a different port by setting it in `Tools->Options->Gauge->API Options` in Visual Studio. Ensure that the port set in this setting is white-listed in your firewall. 
 
